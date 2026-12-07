@@ -46,4 +46,6 @@ void RCC_enable_ADC2(void);
 
 void RCC_enable_UART1(void);
 
+void RCC_enable_SPI01(void);
+
 #endif //_RCC_H_

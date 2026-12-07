@@ -72,7 +72,6 @@ void RCC_enable_ADC1(void)
 	RCC_APB2ENR |= (1UL << 9);
 }
 
-
 void RCC_enable_ADC2(void)
 {
 	RCC_APB2ENR |= (1UL << 10);
@@ -81,4 +80,9 @@ void RCC_enable_ADC2(void)
 void RCC_enable_UART1(void)
 {
 	RCC_APB2ENR |= (1UL << 14);
+}
+
+void RCC_enable_SPI01(void) 
+{
+	RCC_APB2ENR |= (1UL << 12);
 }
