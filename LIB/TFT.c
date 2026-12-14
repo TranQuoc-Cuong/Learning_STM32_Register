@@ -116,7 +116,6 @@ void initTFT(void)
 	TIM2_delay_ms(100);
 }
 
-
 void drawChar(uint8_t x, uint8_t y, char ch, FontDef font, uint16_t color, uint16_t bg)
 {
 	uint8_t i, j;
@@ -134,7 +133,6 @@ void drawChar(uint8_t x, uint8_t y, char ch, FontDef font, uint16_t color, uint1
 		}
 	}
 }
-
 
 void drawString(uint8_t x, uint8_t y, char *str, FontDef font, uint16_t color, uint16_t bg)
 {

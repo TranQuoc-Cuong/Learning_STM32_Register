@@ -10,12 +10,13 @@
 
 #define LCD_CMD_END 0xFF
 
-#define PORT_LED  GPIO_B_BASE
-#define PIN_LED   GPIO_PIN_3
+#define PORT_LED    GPIO_B_BASE
+#define PIN_LED     GPIO_PIN_3
 
 #define PORT_RESET  GPIO_B_BASE
 #define PORT_CS     GPIO_B_BASE
 #define PORT_A0     GPIO_B_BASE //DATA OR CMD
+
 #define PIN_RESET   GPIO_PIN_10
 #define PIN_CS      GPIO_PIN_0
 #define PIN_A0      GPIO_PIN_1
